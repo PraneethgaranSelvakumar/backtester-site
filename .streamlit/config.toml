@@ -1,0 +1,22 @@
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#2438E8"
+backgroundColor = "#FBF8F1"
+secondaryBackgroundColor = "#F1ECDF"
+textColor = "#17203A"
+linkColor = "#2438E8"
+linkUnderline = true
+borderColor = "#D9D2C0"
+showWidgetBorder = true
+baseRadius = "0.7rem"
+font = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
